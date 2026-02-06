@@ -2,6 +2,10 @@
 
 #data set
 dataset is from kaggle and avalible here: https://www.kaggle.com/datasets/somesh24/spambase
+the csv file is also avalible in the files
+#code 
+programmed in python with google colab avalible to download in the files as well as here
+https://colab.research.google.com/drive/1ziKfeKRh2_SL2agvFNTUYfhk_eynigs1?usp=sharing
 
 #about the dataset
 The dataset, according to the Kaggle page, was compiled from a collection of personal emails and actual spam examples. It consists of the frequency of certain words appearing in emails, along with a class variable serving as our target.
